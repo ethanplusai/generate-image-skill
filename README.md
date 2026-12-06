@@ -1,3 +1,5 @@
+> **This has moved to [ethanplusai/skills](https://github.com/ethanplusai/skills/tree/main/plugins/generate-image),** where I keep all my skills. Install generate-image from there, and open issues and pull requests there too. This repo stays up so existing links keep working, but it won't get updates.
+
 <p align="center">
   <img src="assets/showcase/banner.webp" alt="generate-image-skill" width="100%">
 </p>
